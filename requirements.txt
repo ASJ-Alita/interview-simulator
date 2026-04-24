@@ -1,0 +1,10 @@
+# AI面试模拟练习器 - 依赖文件
+# 零依赖设计，仅使用Python标准库
+
+# 无需安装任何额外包
+# 核心依赖（Python内置）：
+# - tkinter: GUI界面
+# - json: 数据存储
+# - datetime: 时间处理
+# - webbrowser: 浏览器打开
+# - filedialog: 文件对话框
